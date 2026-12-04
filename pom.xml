@@ -6,7 +6,7 @@
 
   <groupId>io.repsy</groupId>
   <artifactId>cfpo</artifactId>
-  <version>0.1.3-SNAPSHOT</version>
+  <version>0.1.4-SNAPSHOT</version>
   <name>cfpo - Cloudflare Pages Operator</name>
 
   <properties>
